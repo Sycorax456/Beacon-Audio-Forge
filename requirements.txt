@@ -1,0 +1,7 @@
+customtkinter
+numpy
+pillow
+pyinstaller
+scipy
+sounddevice
+soundfile

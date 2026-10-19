@@ -1,0 +1,9 @@
+{
+  "_nota": "section = indice de la seccion del .bsnd (voice_talk) de cada idioma; folder = nombre de la carpeta que reemplaza a 'english' al extraer. Verificado con ulterior_motives_<idioma>.streamed: en=1, fr=2, it=3, de=4, es=5 (246/246 audios cada uno). La seccion 0 es el idioma que falta (probablemente japones, SIN confirmar): cuando subas un .streamed de ese idioma se completa 'ja'.",
+  "en": {"nombre": "English", "folder": "english", "section": 1},
+  "fr": {"nombre": "Fran\u00e7ais", "folder": "french", "section": 2},
+  "it": {"nombre": "Italiano", "folder": "italian", "section": 3},
+  "de": {"nombre": "Deutsch", "folder": "german", "section": 4},
+  "es": {"nombre": "Espa\u00f1ol", "folder": "spanish", "section": 5},
+  "ja": {"nombre": "Japanese", "folder": "japanese", "section": null}
+}
