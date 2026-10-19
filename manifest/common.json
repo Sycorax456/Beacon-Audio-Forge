@@ -1,0 +1,5017 @@
+{
+ "ui_chapter_clear01": {
+  "file": "ui_chapter_clear01.wav",
+  "size": 4848922,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 4848844,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 110201,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 79.9644,
+  "relative_path": "bgm\\system\\ui_chapter_clear01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_chapter_clear_se01": {
+  "file": "ui_chapter_clear_se01.wav",
+  "size": 292734,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44084,
+  "byte_rate": 46150,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 292656,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 1092,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 6.3413,
+  "relative_path": "bgm\\system\\ui_chapter_clear_se01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_01": {
+  "file": "ui_load_screen_01.wav",
+  "size": 606486,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 606408,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13782,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 10.0005,
+  "relative_path": "bgm\\system\\ui_load_screen_01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_02": {
+  "file": "ui_load_screen_02.wav",
+  "size": 606046,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44099,
+  "byte_rate": 60636,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 605968,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13772,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9935,
+  "relative_path": "bgm\\system\\ui_load_screen_02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_03": {
+  "file": "ui_load_screen_03.wav",
+  "size": 606398,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44101,
+  "byte_rate": 60638,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 606320,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13780,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9989,
+  "relative_path": "bgm\\system\\ui_load_screen_03.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_04": {
+  "file": "ui_load_screen_04.wav",
+  "size": 600722,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 600644,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13651,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9055,
+  "relative_path": "bgm\\system\\ui_load_screen_04.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_05": {
+  "file": "ui_load_screen_05.wav",
+  "size": 605782,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44101,
+  "byte_rate": 60638,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 605704,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13766,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9887,
+  "relative_path": "bgm\\system\\ui_load_screen_05.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_06": {
+  "file": "ui_load_screen_06.wav",
+  "size": 603406,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 603328,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13712,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9498,
+  "relative_path": "bgm\\system\\ui_load_screen_06.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_07": {
+  "file": "ui_load_screen_07.wav",
+  "size": 605562,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44099,
+  "byte_rate": 60636,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 605484,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13761,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9855,
+  "relative_path": "bgm\\system\\ui_load_screen_07.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_load_screen_08": {
+  "file": "ui_load_screen_08.wav",
+  "size": 601206,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 601128,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13662,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.9135,
+  "relative_path": "bgm\\system\\ui_load_screen_08.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_ambient01_01": {
+  "file": "ui_menu_ambient01_01.wav",
+  "size": 2156342,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 2156264,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49006,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 35.5599,
+  "relative_path": "bgm\\system\\ui_menu_ambient01_01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_ambient01_02": {
+  "file": "ui_menu_ambient01_02.wav",
+  "size": 2156342,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 2156264,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49006,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 35.5599,
+  "relative_path": "bgm\\system\\ui_menu_ambient01_02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_title_ambient01_01": {
+  "file": "ui_title_ambient01_01.wav",
+  "size": 4763914,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 4763836,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108269,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 78.5625,
+  "relative_path": "bgm\\system\\ui_title_ambient01_01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_title_ambient01_02": {
+  "file": "ui_title_ambient01_02.wav",
+  "size": 4766686,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 4766608,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108332,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 78.6083,
+  "relative_path": "bgm\\system\\ui_title_ambient01_02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "pinknoiz_21dbrms_l": {
+  "file": "pinknoiz_21dbrms_l.wav",
+  "size": 162746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44099,
+  "byte_rate": 60636,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 162668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 3697,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.6827,
+  "relative_path": "check_signals\\pinknoiz_21dbrms_l.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "pinknoiz_21dbrms_mono": {
+  "file": "pinknoiz_21dbrms_mono.wav",
+  "size": 81412,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44099,
+  "byte_rate": 30318,
+  "block_align": 22,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 81334,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 3697,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.6827,
+  "relative_path": "check_signals\\pinknoiz_21dbrms_mono.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "pinknoiz_21dbrms_r": {
+  "file": "pinknoiz_21dbrms_r.wav",
+  "size": 162746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44099,
+  "byte_rate": 60636,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 162668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 3697,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.6827,
+  "relative_path": "check_signals\\pinknoiz_21dbrms_r.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "sine_12db_mono": {
+  "file": "sine_12db_mono.wav",
+  "size": 19152,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44096,
+  "byte_rate": 30316,
+  "block_align": 22,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19074,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 867,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6292,
+  "relative_path": "check_signals\\sine_12db_mono.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "sine_18db_mono": {
+  "file": "sine_18db_mono.wav",
+  "size": 19152,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44096,
+  "byte_rate": 30316,
+  "block_align": 22,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19074,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 867,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6292,
+  "relative_path": "check_signals\\sine_18db_mono.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_chapter_clear": {
+  "file": "ui_chapter_clear.wav",
+  "size": 92538,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44158,
+  "byte_rate": 46227,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 92460,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 345,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.0001,
+  "relative_path": "ui\\common\\ui_chapter_clear.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_clearcount": {
+  "file": "ui_clearcount.wav",
+  "size": 320874,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44117,
+  "byte_rate": 46184,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 320796,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 1197,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 6.9459,
+  "relative_path": "ui\\common\\ui_clearcount.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_deceased_end_01": {
+  "file": "ui_deceased_end_01.wav",
+  "size": 183122,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44094,
+  "byte_rate": 46160,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 183044,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 683,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 3.9653,
+  "relative_path": "ui\\common\\ui_deceased_end_01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_deceased_end_02": {
+  "file": "ui_deceased_end_02.wav",
+  "size": 183122,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44094,
+  "byte_rate": 46160,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 183044,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 683,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 3.9653,
+  "relative_path": "ui\\common\\ui_deceased_end_02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_deceased_intro_01": {
+  "file": "ui_deceased_intro_01.wav",
+  "size": 550122,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44103,
+  "byte_rate": 60641,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 550044,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 12501,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.0704,
+  "relative_path": "ui\\common\\ui_deceased_intro_01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_deceased_intro_02": {
+  "file": "ui_deceased_intro_02.wav",
+  "size": 552938,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44103,
+  "byte_rate": 60641,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 552860,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 12565,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.1168,
+  "relative_path": "ui\\common\\ui_deceased_intro_02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_get_collection01": {
+  "file": "ui_get_collection01.wav",
+  "size": 138634,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44117,
+  "byte_rate": 46184,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 138556,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 517,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 3.0,
+  "relative_path": "ui\\common\\ui_get_collection01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_get_keyitem01": {
+  "file": "ui_get_keyitem01.wav",
+  "size": 138634,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44117,
+  "byte_rate": 46184,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 138556,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 517,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 3.0,
+  "relative_path": "ui\\common\\ui_get_keyitem01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_get_note": {
+  "file": "ui_get_note.wav",
+  "size": 237258,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44119,
+  "byte_rate": 46187,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 237180,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 885,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 5.1352,
+  "relative_path": "ui\\common\\ui_get_note.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_cancel": {
+  "file": "ui_menu_cancel.wav",
+  "size": 27950,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44146,
+  "byte_rate": 46215,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 27872,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 104,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6031,
+  "relative_path": "ui\\common\\ui_menu_cancel.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_decide01": {
+  "file": "ui_menu_decide01.wav",
+  "size": 45638,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44016,
+  "byte_rate": 46079,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 45560,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 170,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9887,
+  "relative_path": "ui\\common\\ui_menu_decide01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_decide04": {
+  "file": "ui_menu_decide04.wav",
+  "size": 23126,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44032,
+  "byte_rate": 46096,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 23048,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 86,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5,
+  "relative_path": "ui\\common\\ui_menu_decide04.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_in": {
+  "file": "ui_menu_in.wav",
+  "size": 71366,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 46167,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 71288,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 266,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.5441,
+  "relative_path": "ui\\common\\ui_menu_in.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_logo": {
+  "file": "ui_menu_logo.wav",
+  "size": 337222,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44116,
+  "byte_rate": 46183,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 337144,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 1258,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 7.3,
+  "relative_path": "ui\\common\\ui_menu_logo.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_no": {
+  "file": "ui_menu_no.wav",
+  "size": 18034,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44276,
+  "byte_rate": 46351,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 17956,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 67,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3874,
+  "relative_path": "ui\\common\\ui_menu_no.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_out": {
+  "file": "ui_menu_out.wav",
+  "size": 14014,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44373,
+  "byte_rate": 46452,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13936,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 52,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3,
+  "relative_path": "ui\\common\\ui_menu_out.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_menu_select00": {
+  "file": "ui_menu_select00.wav",
+  "size": 49658,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44220,
+  "byte_rate": 46292,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 49580,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 185,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.071,
+  "relative_path": "ui\\common\\ui_menu_select00.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_near_death": {
+  "file": "ui_near_death.wav",
+  "size": 1455510,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 1455432,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 33078,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 24.0022,
+  "relative_path": "ui\\common\\ui_near_death.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_newwep_get_in": {
+  "file": "ui_newwep_get_in.wav",
+  "size": 121214,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44131,
+  "byte_rate": 46199,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 121136,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 452,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.622,
+  "relative_path": "ui\\common\\ui_newwep_get_in.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_newwep_get_out": {
+  "file": "ui_newwep_get_out.wav",
+  "size": 14014,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44373,
+  "byte_rate": 46452,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13936,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 52,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3,
+  "relative_path": "ui\\common\\ui_newwep_get_out.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_save_dialog_close": {
+  "file": "ui_save_dialog_close.wav",
+  "size": 14014,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44373,
+  "byte_rate": 46452,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13936,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 52,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3,
+  "relative_path": "ui\\common\\ui_save_dialog_close.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_save_dialog_open": {
+  "file": "ui_save_dialog_open.wav",
+  "size": 61450,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44059,
+  "byte_rate": 46124,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 61372,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 229,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.3306,
+  "relative_path": "ui\\common\\ui_save_dialog_open.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_save_ok": {
+  "file": "ui_save_ok.wav",
+  "size": 61450,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44196,
+  "byte_rate": 46267,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 61372,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 229,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.3265,
+  "relative_path": "ui\\common\\ui_save_ok.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_title_start": {
+  "file": "ui_title_start.wav",
+  "size": 45638,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44016,
+  "byte_rate": 46079,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 45560,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 170,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9887,
+  "relative_path": "ui\\common\\ui_title_start.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_window_close": {
+  "file": "ui_window_close.wav",
+  "size": 18570,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44160,
+  "byte_rate": 46230,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 18492,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 69,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4,
+  "relative_path": "ui\\common\\ui_window_close.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_window_open": {
+  "file": "ui_window_open.wav",
+  "size": 44298,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44042,
+  "byte_rate": 46106,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 44220,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 165,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9591,
+  "relative_path": "ui\\common\\ui_window_open.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "se_vr_start": {
+  "file": "se_vr_start.wav",
+  "size": 69070,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44111,
+  "byte_rate": 30326,
+  "block_align": 22,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 68992,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 3136,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.275,
+  "relative_path": "ui\\gimmick\\se_vr_start.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "se_vr_stop": {
+  "file": "se_vr_stop.wav",
+  "size": 19374,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44230,
+  "byte_rate": 23151,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19296,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 144,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8335,
+  "relative_path": "ui\\gimmick\\se_vr_stop.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_act_icon01": {
+  "file": "ui_act_icon01.wav",
+  "size": 11870,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44471,
+  "byte_rate": 46555,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 11792,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 44,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2533,
+  "relative_path": "ui\\hud\\ui_act_icon01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_act_icon02": {
+  "file": "ui_act_icon02.wav",
+  "size": 4098,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44459,
+  "byte_rate": 23271,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 4020,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 30,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.1727,
+  "relative_path": "ui\\hud\\ui_act_icon02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_act_icon03": {
+  "file": "ui_act_icon03.wav",
+  "size": 6778,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 43956,
+  "byte_rate": 46016,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6700,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 25,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.1456,
+  "relative_path": "ui\\hud\\ui_act_icon03.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_gus_alarm01": {
+  "file": "ui_gus_alarm01.wav",
+  "size": 26962,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44083,
+  "byte_rate": 60614,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 26884,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 611,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4435,
+  "relative_path": "ui\\hud\\ui_gus_alarm01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_cancel": {
+  "file": "ui_hud_cancel.wav",
+  "size": 13746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44331,
+  "byte_rate": 46409,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 51,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2945,
+  "relative_path": "ui\\hud\\ui_hud_cancel.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_decide01": {
+  "file": "ui_hud_decide01.wav",
+  "size": 13210,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 43921,
+  "byte_rate": 45979,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13132,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2856,
+  "relative_path": "ui\\hud\\ui_hud_decide01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_decide03": {
+  "file": "ui_hud_decide03.wav",
+  "size": 26878,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44200,
+  "byte_rate": 46271,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 26800,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 100,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5792,
+  "relative_path": "ui\\hud\\ui_hud_decide03.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_decide04": {
+  "file": "ui_hud_decide04.wav",
+  "size": 59306,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44131,
+  "byte_rate": 46199,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 59228,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 221,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.282,
+  "relative_path": "ui\\hud\\ui_hud_decide04.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_decide05": {
+  "file": "ui_hud_decide05.wav",
+  "size": 59306,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44194,
+  "byte_rate": 46265,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 59228,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 221,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.2802,
+  "relative_path": "ui\\hud\\ui_hud_decide05.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_info01": {
+  "file": "ui_hud_info01.wav",
+  "size": 135418,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44120,
+  "byte_rate": 46188,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 135340,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 505,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.9302,
+  "relative_path": "ui\\hud\\ui_hud_info01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_info02": {
+  "file": "ui_hud_info02.wav",
+  "size": 92538,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44160,
+  "byte_rate": 46230,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 92460,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 345,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.0,
+  "relative_path": "ui\\hud\\ui_hud_info02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_menu_in01": {
+  "file": "ui_hud_menu_in01.wav",
+  "size": 79674,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44097,
+  "byte_rate": 46164,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 79596,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 297,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.7242,
+  "relative_path": "ui\\hud\\ui_hud_menu_in01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_menu_out01": {
+  "file": "ui_hud_menu_out01.wav",
+  "size": 29022,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44230,
+  "byte_rate": 46303,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 28944,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6251,
+  "relative_path": "ui\\hud\\ui_hud_menu_out01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_ng01": {
+  "file": "ui_hud_ng01.wav",
+  "size": 18034,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44276,
+  "byte_rate": 46351,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 17956,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 67,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3874,
+  "relative_path": "ui\\hud\\ui_hud_ng01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_ng02": {
+  "file": "ui_hud_ng02.wav",
+  "size": 18570,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44270,
+  "byte_rate": 46345,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 18492,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 69,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.399,
+  "relative_path": "ui\\hud\\ui_hud_ng02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_select01": {
+  "file": "ui_hud_select01.wav",
+  "size": 21250,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44240,
+  "byte_rate": 46313,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 21172,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 79,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4571,
+  "relative_path": "ui\\hud\\ui_hud_select01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_select02": {
+  "file": "ui_hud_select02.wav",
+  "size": 20446,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44118,
+  "byte_rate": 46186,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 20368,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 76,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.441,
+  "relative_path": "ui\\hud\\ui_hud_select02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_select04": {
+  "file": "ui_hud_select04.wav",
+  "size": 23394,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44209,
+  "byte_rate": 46281,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 23316,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 87,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5038,
+  "relative_path": "ui\\hud\\ui_hud_select04.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_hud_select05": {
+  "file": "ui_hud_select05.wav",
+  "size": 15354,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44316,
+  "byte_rate": 46393,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15276,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 57,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3293,
+  "relative_path": "ui\\hud\\ui_hud_select05.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_joseph_heal": {
+  "file": "ui_joseph_heal.wav",
+  "size": 52614,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44080,
+  "byte_rate": 60610,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 52536,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 1194,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8668,
+  "relative_path": "ui\\hud\\ui_joseph_heal.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_keyitem_info01": {
+  "file": "ui_keyitem_info01.wav",
+  "size": 113174,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44095,
+  "byte_rate": 46161,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 113096,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 422,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.45,
+  "relative_path": "ui\\hud\\ui_keyitem_info01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_set_item02": {
+  "file": "ui_set_item02.wav",
+  "size": 15354,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44319,
+  "byte_rate": 46396,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15276,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 57,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3292,
+  "relative_path": "ui\\hud\\ui_set_item02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_set_wep01": {
+  "file": "ui_set_wep01.wav",
+  "size": 18034,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44105,
+  "byte_rate": 46172,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 17956,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 67,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3889,
+  "relative_path": "ui\\hud\\ui_set_wep01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_buy01": {
+  "file": "ui_skills_buy01.wav",
+  "size": 46174,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 46167,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 46096,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 172,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9985,
+  "relative_path": "ui\\hud\\ui_skills_buy01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_cancel01": {
+  "file": "ui_skills_cancel01.wav",
+  "size": 13746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44331,
+  "byte_rate": 46409,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 51,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2945,
+  "relative_path": "ui\\hud\\ui_skills_cancel01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_complete": {
+  "file": "ui_skills_complete.wav",
+  "size": 76458,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44177,
+  "byte_rate": 46247,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 76380,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 285,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.6515,
+  "relative_path": "ui\\hud\\ui_skills_complete.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_decide01": {
+  "file": "ui_skills_decide01.wav",
+  "size": 88250,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44160,
+  "byte_rate": 46230,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 88172,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 329,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.9072,
+  "relative_path": "ui\\hud\\ui_skills_decide01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_menuin01": {
+  "file": "ui_skills_menuin01.wav",
+  "size": 1617122,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 60637,
+  "block_align": 44,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 1617044,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 36751,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 26.6674,
+  "relative_path": "ui\\hud\\ui_skills_menuin01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_menuout01": {
+  "file": "ui_skills_menuout01.wav",
+  "size": 29022,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44230,
+  "byte_rate": 46303,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 28944,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6251,
+  "relative_path": "ui\\hud\\ui_skills_menuout01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_ng01": {
+  "file": "ui_skills_ng01.wav",
+  "size": 18034,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44276,
+  "byte_rate": 46351,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 17956,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 67,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3874,
+  "relative_path": "ui\\hud\\ui_skills_ng01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_select01": {
+  "file": "ui_skills_select01.wav",
+  "size": 44030,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44057,
+  "byte_rate": 46122,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 43952,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 164,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9529,
+  "relative_path": "ui\\hud\\ui_skills_select01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_select02": {
+  "file": "ui_skills_select02.wav",
+  "size": 15354,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44316,
+  "byte_rate": 46393,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15276,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 57,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3293,
+  "relative_path": "ui\\hud\\ui_skills_select02.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_skills_select03": {
+  "file": "ui_skills_select03.wav",
+  "size": 49658,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44220,
+  "byte_rate": 46292,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 49580,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 185,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.071,
+  "relative_path": "ui\\hud\\ui_skills_select03.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_trapgun_bullet_make": {
+  "file": "ui_trapgun_bullet_make.wav",
+  "size": 38670,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44012,
+  "byte_rate": 46075,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 38592,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 144,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8376,
+  "relative_path": "ui\\hud\\ui_trapgun_bullet_make.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_trapgun_change": {
+  "file": "ui_trapgun_change.wav",
+  "size": 13478,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 43677,
+  "byte_rate": 45724,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13400,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 50,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2931,
+  "relative_path": "ui\\hud\\ui_trapgun_change.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_tutrial_info01": {
+  "file": "ui_tutrial_info01.wav",
+  "size": 270758,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44114,
+  "byte_rate": 46181,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 270680,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 1010,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 5.8612,
+  "relative_path": "ui\\hud\\ui_tutrial_info01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_use_heal01": {
+  "file": "ui_use_heal01.wav",
+  "size": 79942,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44116,
+  "byte_rate": 46183,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 79864,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 298,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.7293,
+  "relative_path": "ui\\hud\\ui_use_heal01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ },
+ "ui_use_wep01": {
+  "file": "ui_use_wep01.wav",
+  "size": 29826,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 43947,
+  "byte_rate": 46007,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 29748,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 111,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6466,
+  "relative_path": "ui\\hud\\ui_use_wep01.wav",
+  "streamed_file": "common.streamed",
+  "tangoresource_file": "common.tangoresource"
+ }
+}

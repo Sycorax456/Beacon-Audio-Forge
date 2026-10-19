@@ -1,0 +1,6905 @@
+{
+ "dlc_staff_credit": {
+  "file": "dlc_staff_credit.wav",
+  "size": 26502866,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 46167,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 26502788,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 98891,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 574.0611,
+  "relative_path": "sound\\bgm\\dlc\\kid\\system\\dlc_staff_credit.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ch4_joke_credit": {
+  "file": "ch4_joke_credit.wav",
+  "size": 2571806,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44102,
+  "byte_rate": 46169,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 2571728,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 9596,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 55.7021,
+  "relative_path": "sound\\bgm\\dlc\\kid2\\ch4\\ch4_joke_credit.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_axe_hit_01": {
+  "file": "player_axe_hit_01.wav",
+  "size": 32372,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44026,
+  "byte_rate": 23044,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 32294,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 241,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.4014,
+  "relative_path": "sound\\common\\axe\\player_axe_hit_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_axe_hit_02": {
+  "file": "player_axe_hit_02.wav",
+  "size": 39608,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44165,
+  "byte_rate": 23117,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 39530,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 295,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.71,
+  "relative_path": "sound\\common\\axe\\player_axe_hit_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_axe_hit_03": {
+  "file": "player_axe_hit_03.wav",
+  "size": 33846,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44134,
+  "byte_rate": 23101,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 33768,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 252,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.4617,
+  "relative_path": "sound\\common\\axe\\player_axe_hit_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_axe_hit_04": {
+  "file": "player_axe_hit_04.wav",
+  "size": 35588,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44107,
+  "byte_rate": 23087,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 35510,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 265,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.5381,
+  "relative_path": "sound\\common\\axe\\player_axe_hit_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "alpha3_head_hit_01": {
+  "file": "alpha3_head_hit_01.wav",
+  "size": 20044,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44248,
+  "byte_rate": 23161,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19966,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 149,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8621,
+  "relative_path": "sound\\common\\bullet\\impacts\\armored_car_gun\\alpha3_head_hit_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "alpha3_head_hit_02": {
+  "file": "alpha3_head_hit_02.wav",
+  "size": 23662,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44122,
+  "byte_rate": 23095,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 23584,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 176,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.0212,
+  "relative_path": "sound\\common\\bullet\\impacts\\armored_car_gun\\alpha3_head_hit_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "alpha3_head_hit_03": {
+  "file": "alpha3_head_hit_03.wav",
+  "size": 23394,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44104,
+  "byte_rate": 23085,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 23316,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 174,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.01,
+  "relative_path": "sound\\common\\bullet\\impacts\\armored_car_gun\\alpha3_head_hit_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "dirt01_01": {
+  "file": "dirt01_01.wav",
+  "size": 11066,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44127,
+  "byte_rate": 23097,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10988,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 82,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4757,
+  "relative_path": "sound\\common\\knife\\dirt\\dirt01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "dirt01_02": {
+  "file": "dirt01_02.wav",
+  "size": 18436,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44050,
+  "byte_rate": 23057,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 18358,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 137,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7962,
+  "relative_path": "sound\\common\\knife\\dirt\\dirt01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "dirt01_03": {
+  "file": "dirt01_03.wav",
+  "size": 16158,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43940,
+  "byte_rate": 22999,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 16080,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 120,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6991,
+  "relative_path": "sound\\common\\knife\\dirt\\dirt01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "flesh01_01": {
+  "file": "flesh01_01.wav",
+  "size": 14282,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44167,
+  "byte_rate": 23118,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14204,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 106,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6144,
+  "relative_path": "sound\\common\\knife\\flesh\\flesh01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "flesh01_02": {
+  "file": "flesh01_02.wav",
+  "size": 15086,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44149,
+  "byte_rate": 23109,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15008,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 112,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6494,
+  "relative_path": "sound\\common\\knife\\flesh\\flesh01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "flesh01_03": {
+  "file": "flesh01_03.wav",
+  "size": 16962,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44236,
+  "byte_rate": 23154,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 16884,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 126,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7292,
+  "relative_path": "sound\\common\\knife\\flesh\\flesh01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "flesh01_04": {
+  "file": "flesh01_04.wav",
+  "size": 19106,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44000,
+  "byte_rate": 23031,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19028,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 142,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8262,
+  "relative_path": "sound\\common\\knife\\flesh\\flesh01_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_01": {
+  "file": "freeze_01.wav",
+  "size": 25002,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44205,
+  "byte_rate": 23138,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 24924,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 186,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.0772,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\freeze\\freeze_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_02": {
+  "file": "freeze_02.wav",
+  "size": 25136,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44215,
+  "byte_rate": 23143,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 25058,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 187,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.0827,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\freeze\\freeze_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_03": {
+  "file": "freeze_03.wav",
+  "size": 29290,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44099,
+  "byte_rate": 23083,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 29212,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 218,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.2655,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\freeze\\freeze_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_04": {
+  "file": "freeze_04.wav",
+  "size": 28084,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44033,
+  "byte_rate": 23048,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 28006,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 209,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.2151,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\freeze\\freeze_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "glass01_01": {
+  "file": "glass01_01.wav",
+  "size": 15220,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44231,
+  "byte_rate": 23152,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15142,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 113,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.654,
+  "relative_path": "sound\\common\\knife\\glass\\glass01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "glass01_02": {
+  "file": "glass01_02.wav",
+  "size": 16694,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43981,
+  "byte_rate": 23021,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 16616,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 124,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7218,
+  "relative_path": "sound\\common\\knife\\glass\\glass01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "glass01_03": {
+  "file": "glass01_03.wav",
+  "size": 14684,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44081,
+  "byte_rate": 23073,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14606,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 109,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.633,
+  "relative_path": "sound\\common\\knife\\glass\\glass01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "liquid01_01": {
+  "file": "liquid01_01.wav",
+  "size": 27146,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44029,
+  "byte_rate": 23046,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 27068,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 202,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.1745,
+  "relative_path": "sound\\common\\knife\\liquid\\liquid01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "liquid01_02": {
+  "file": "liquid01_02.wav",
+  "size": 14952,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44225,
+  "byte_rate": 23149,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14874,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 111,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6425,
+  "relative_path": "sound\\common\\knife\\liquid\\liquid01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "liquid01_03": {
+  "file": "liquid01_03.wav",
+  "size": 18034,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44032,
+  "byte_rate": 23048,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 17956,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 134,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7791,
+  "relative_path": "sound\\common\\knife\\liquid\\liquid01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "mask_hit_01": {
+  "file": "mask_hit_01.wav",
+  "size": 14148,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44260,
+  "byte_rate": 23167,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14070,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 105,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6073,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\mask_break\\mask_hit_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "mask_hit_02": {
+  "file": "mask_hit_02.wav",
+  "size": 14550,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44067,
+  "byte_rate": 23066,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14472,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6274,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\mask_break\\mask_hit_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "mask_hit_03": {
+  "file": "mask_hit_03.wav",
+  "size": 13746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43938,
+  "byte_rate": 22998,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 102,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5943,
+  "relative_path": "sound\\common\\bullet\\impacts\\revolver\\mask_break\\mask_hit_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "metal01_01": {
+  "file": "metal01_01.wav",
+  "size": 9860,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44013,
+  "byte_rate": 23038,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 9782,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 73,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4246,
+  "relative_path": "sound\\common\\knife\\metal\\metal01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "metal01_02": {
+  "file": "metal01_02.wav",
+  "size": 9324,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44407,
+  "byte_rate": 23244,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 9246,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 69,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3978,
+  "relative_path": "sound\\common\\knife\\metal\\metal01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "metal01_03": {
+  "file": "metal01_03.wav",
+  "size": 9994,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43910,
+  "byte_rate": 22984,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 9916,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 74,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4314,
+  "relative_path": "sound\\common\\knife\\metal\\metal01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "stone01_01": {
+  "file": "stone01_01.wav",
+  "size": 12272,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43865,
+  "byte_rate": 22960,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12194,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 91,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5311,
+  "relative_path": "sound\\common\\knife\\stone\\stone01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "stone01_02": {
+  "file": "stone01_02.wav",
+  "size": 13612,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43930,
+  "byte_rate": 22994,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13534,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 101,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5886,
+  "relative_path": "sound\\common\\knife\\stone\\stone01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "stone01_03": {
+  "file": "stone01_03.wav",
+  "size": 19374,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44168,
+  "byte_rate": 23119,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19296,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 144,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8346,
+  "relative_path": "sound\\common\\knife\\stone\\stone01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wood01_01": {
+  "file": "wood01_01.wav",
+  "size": 8252,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43808,
+  "byte_rate": 22930,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 8174,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 61,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3565,
+  "relative_path": "sound\\common\\knife\\wood\\wood01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wood01_02": {
+  "file": "wood01_02.wav",
+  "size": 7582,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43950,
+  "byte_rate": 23005,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 7504,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 56,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3262,
+  "relative_path": "sound\\common\\knife\\wood\\wood01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wood01_03": {
+  "file": "wood01_03.wav",
+  "size": 7180,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43797,
+  "byte_rate": 22924,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 7102,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 53,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3098,
+  "relative_path": "sound\\common\\knife\\wood\\wood01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "flesh01_06": {
+  "file": "flesh01_06.wav",
+  "size": 20312,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43977,
+  "byte_rate": 23019,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 20234,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 151,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.879,
+  "relative_path": "sound\\common\\knife\\flesh\\flesh01_06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_shotgun_01": {
+  "file": "freeze_shotgun_01.wav",
+  "size": 31434,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44177,
+  "byte_rate": 23123,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 31356,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 234,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.356,
+  "relative_path": "sound\\common\\bullet\\impacts\\shotgun\\freeze\\freeze_shotgun_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_shotgun_02": {
+  "file": "freeze_shotgun_02.wav",
+  "size": 32238,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44122,
+  "byte_rate": 23095,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 32160,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 240,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.3925,
+  "relative_path": "sound\\common\\bullet\\impacts\\shotgun\\freeze\\freeze_shotgun_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "flesh01_05": {
+  "file": "flesh01_05.wav",
+  "size": 12138,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44308,
+  "byte_rate": 23192,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12060,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 90,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.52,
+  "relative_path": "sound\\common\\knife\\flesh\\flesh01_05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "torch_fire": {
+  "file": "torch_fire.wav",
+  "size": 289620,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44100,
+  "byte_rate": 30318,
+  "block_align": 22,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 289542,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 13161,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 9.5499,
+  "relative_path": "sound\\dlc_kid\\common01\\kid_common01\\torch_fire.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "common_axehit01_01": {
+  "file": "common_axehit01_01.wav",
+  "size": 18570,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44198,
+  "byte_rate": 23134,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 18492,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 138,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7993,
+  "relative_path": "sound\\enemy\\common02\\axehit01\\common_axehit01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "common_axehit01_02": {
+  "file": "common_axehit01_02.wav",
+  "size": 21652,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44152,
+  "byte_rate": 23110,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 21574,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 161,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9335,
+  "relative_path": "sound\\enemy\\common02\\axehit01\\common_axehit01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "common_axehit01_03": {
+  "file": "common_axehit01_03.wav",
+  "size": 17766,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44082,
+  "byte_rate": 23074,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 17688,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 132,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7666,
+  "relative_path": "sound\\enemy\\common02\\axehit01\\common_axehit01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "common_axehit01_04": {
+  "file": "common_axehit01_04.wav",
+  "size": 19240,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44106,
+  "byte_rate": 23086,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 19162,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 143,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.83,
+  "relative_path": "sound\\enemy\\common02\\axehit01\\common_axehit01_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "axehit01_01": {
+  "file": "axehit01_01.wav",
+  "size": 6778,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44214,
+  "byte_rate": 23143,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6700,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 50,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2895,
+  "relative_path": "sound\\npc\\weapon\\axehit01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "axehit01_02": {
+  "file": "axehit01_02.wav",
+  "size": 6510,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43691,
+  "byte_rate": 22869,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6432,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 48,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2812,
+  "relative_path": "sound\\npc\\weapon\\axehit01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "axehit01_03": {
+  "file": "axehit01_03.wav",
+  "size": 6778,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43956,
+  "byte_rate": 23008,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6700,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 50,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2912,
+  "relative_path": "sound\\npc\\weapon\\axehit01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "axehit01_04": {
+  "file": "axehit01_04.wav",
+  "size": 6644,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44337,
+  "byte_rate": 23207,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6566,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2829,
+  "relative_path": "sound\\npc\\weapon\\axehit01_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "axehit01_05": {
+  "file": "axehit01_05.wav",
+  "size": 6644,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44422,
+  "byte_rate": 23252,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6566,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2824,
+  "relative_path": "sound\\npc\\weapon\\axehit01_05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "weaponfly01_large01": {
+  "file": "weaponfly01_large01.wav",
+  "size": 55232,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44108,
+  "byte_rate": 30324,
+  "block_align": 22,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 32,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 55154,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 2507,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.8188,
+  "relative_path": "sound\\npc\\weapon\\weaponfly01_large01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "bottle01_pickup": {
+  "file": "bottle01_pickup.wav",
+  "size": 7448,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44314,
+  "byte_rate": 23195,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 7370,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 55,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3177,
+  "relative_path": "sound\\obj\\bottle01_pickup.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_01": {
+  "file": "obj_com_bottle_bounce01_01.wav",
+  "size": 10262,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44037,
+  "byte_rate": 23050,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10184,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 76,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4418,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_02": {
+  "file": "obj_com_bottle_bounce01_02.wav",
+  "size": 13880,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44080,
+  "byte_rate": 23073,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13802,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 103,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5982,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_03": {
+  "file": "obj_com_bottle_bounce01_03.wav",
+  "size": 11334,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44250,
+  "byte_rate": 23162,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 11256,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 84,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.486,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_04": {
+  "file": "obj_com_bottle_bounce01_04.wav",
+  "size": 8252,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44436,
+  "byte_rate": 23259,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 8174,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 61,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3514,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_05": {
+  "file": "obj_com_bottle_bounce01_05.wav",
+  "size": 10664,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44157,
+  "byte_rate": 23113,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10586,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 79,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.458,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_06": {
+  "file": "obj_com_bottle_bounce01_06.wav",
+  "size": 8252,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44381,
+  "byte_rate": 23230,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 8174,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 61,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3519,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_07": {
+  "file": "obj_com_bottle_bounce01_07.wav",
+  "size": 15622,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44216,
+  "byte_rate": 23144,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15544,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 116,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6716,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_07.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce01_08": {
+  "file": "obj_com_bottle_bounce01_08.wav",
+  "size": 5170,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43910,
+  "byte_rate": 22984,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 5092,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 38,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2215,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce01_08.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_01": {
+  "file": "obj_com_bottle_bounce02_01.wav",
+  "size": 6644,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44551,
+  "byte_rate": 23319,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6566,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2816,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_02": {
+  "file": "obj_com_bottle_bounce02_02.wav",
+  "size": 10530,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44318,
+  "byte_rate": 23197,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10452,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 78,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4506,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_03": {
+  "file": "obj_com_bottle_bounce02_03.wav",
+  "size": 9860,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44121,
+  "byte_rate": 23094,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 9782,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 73,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4236,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_04": {
+  "file": "obj_com_bottle_bounce02_04.wav",
+  "size": 16158,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44109,
+  "byte_rate": 23088,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 16080,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 120,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6965,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_05": {
+  "file": "obj_com_bottle_bounce02_05.wav",
+  "size": 12138,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44104,
+  "byte_rate": 23085,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12060,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 90,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5224,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_06": {
+  "file": "obj_com_bottle_bounce02_06.wav",
+  "size": 14550,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43968,
+  "byte_rate": 23014,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14472,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6288,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_07": {
+  "file": "obj_com_bottle_bounce02_07.wav",
+  "size": 6242,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43888,
+  "byte_rate": 22972,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6164,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 46,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2683,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_07.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_bounce02_08": {
+  "file": "obj_com_bottle_bounce02_08.wav",
+  "size": 13746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44146,
+  "byte_rate": 23107,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 102,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5915,
+  "relative_path": "sound\\obj\\obj_com_bottle_bounce02_08.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_01": {
+  "file": "obj_com_bottle_move01_01.wav",
+  "size": 12808,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43892,
+  "byte_rate": 22974,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12730,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 95,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5541,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_02": {
+  "file": "obj_com_bottle_move01_02.wav",
+  "size": 14818,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43925,
+  "byte_rate": 22991,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14740,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 110,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6411,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_03": {
+  "file": "obj_com_bottle_move01_03.wav",
+  "size": 12674,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43927,
+  "byte_rate": 22993,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12596,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 94,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5478,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_04": {
+  "file": "obj_com_bottle_move01_04.wav",
+  "size": 11736,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43995,
+  "byte_rate": 23028,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 11658,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 87,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5062,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_05": {
+  "file": "obj_com_bottle_move01_05.wav",
+  "size": 18704,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44147,
+  "byte_rate": 23108,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 18626,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 139,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.806,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_06": {
+  "file": "obj_com_bottle_move01_06.wav",
+  "size": 20446,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44092,
+  "byte_rate": 23079,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 20368,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 152,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.8825,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_07": {
+  "file": "obj_com_bottle_move01_07.wav",
+  "size": 11200,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44185,
+  "byte_rate": 23128,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 11122,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 83,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4809,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_07.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "obj_com_bottle_move01_08": {
+  "file": "obj_com_bottle_move01_08.wav",
+  "size": 12540,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44228,
+  "byte_rate": 23150,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12462,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 93,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5383,
+  "relative_path": "sound\\obj\\obj_com_bottle_move01_08.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "bottle_crash02_01": {
+  "file": "bottle_crash02_01.wav",
+  "size": 49926,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44148,
+  "byte_rate": 23108,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 49848,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 372,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.1571,
+  "relative_path": "sound\\obj\\bottle\\bottle_crash02_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "bottle_crash02_02": {
+  "file": "bottle_crash02_02.wav",
+  "size": 33444,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44061,
+  "byte_rate": 23063,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 33366,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 249,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.4467,
+  "relative_path": "sound\\obj\\bottle\\bottle_crash02_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "bottle_crash02_03": {
+  "file": "bottle_crash02_03.wav",
+  "size": 42020,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44087,
+  "byte_rate": 23076,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 41942,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 313,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.8175,
+  "relative_path": "sound\\obj\\bottle\\bottle_crash02_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "pic_frame_bounce01_03": {
+  "file": "pic_frame_bounce01_03.wav",
+  "size": 7850,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44008,
+  "byte_rate": 23035,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 7772,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 58,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3374,
+  "relative_path": "sound\\obj\\pic_frame\\pic_frame_bounce01_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "pic_frame_bounce01_04": {
+  "file": "pic_frame_bounce01_04.wav",
+  "size": 12540,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43919,
+  "byte_rate": 22988,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12462,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 93,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5421,
+  "relative_path": "sound\\obj\\pic_frame\\pic_frame_bounce01_04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "pic_frame_bounce01_05": {
+  "file": "pic_frame_bounce01_05.wav",
+  "size": 4232,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43884,
+  "byte_rate": 22970,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 4154,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 31,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.1808,
+  "relative_path": "sound\\obj\\pic_frame\\pic_frame_bounce01_05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "pic_frame_bounce01_06": {
+  "file": "pic_frame_bounce01_06.wav",
+  "size": 8788,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44174,
+  "byte_rate": 23122,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 8710,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 65,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3767,
+  "relative_path": "sound\\obj\\pic_frame\\pic_frame_bounce01_06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "pic_frame_bounce01_07": {
+  "file": "pic_frame_bounce01_07.wav",
+  "size": 8118,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44334,
+  "byte_rate": 23206,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 8040,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 60,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3465,
+  "relative_path": "sound\\obj\\pic_frame\\pic_frame_bounce01_07.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "brass_knuckles_01": {
+  "file": "brass_knuckles_01.wav",
+  "size": 12540,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44115,
+  "byte_rate": 23091,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12462,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 93,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5397,
+  "relative_path": "sound\\player\\attack\\brass_knuckles_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "brass_knuckles_02": {
+  "file": "brass_knuckles_02.wav",
+  "size": 13344,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44177,
+  "byte_rate": 23123,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13266,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 99,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5737,
+  "relative_path": "sound\\player\\attack\\brass_knuckles_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "brass_knuckles_03": {
+  "file": "brass_knuckles_03.wav",
+  "size": 18302,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44219,
+  "byte_rate": 23145,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 18224,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 136,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.7874,
+  "relative_path": "sound\\player\\attack\\brass_knuckles_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_stomp_01": {
+  "file": "freeze_stomp_01.wav",
+  "size": 32238,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44130,
+  "byte_rate": 23099,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 32160,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 240,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.3923,
+  "relative_path": "sound\\player\\attack\\freeze_stomp_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "freeze_stomp_02": {
+  "file": "freeze_stomp_02.wav",
+  "size": 31702,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44099,
+  "byte_rate": 23083,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 31624,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 236,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.37,
+  "relative_path": "sound\\player\\attack\\freeze_stomp_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_punch_hit_01": {
+  "file": "player_punch_hit_01.wav",
+  "size": 13746,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43992,
+  "byte_rate": 23027,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 13668,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 102,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5936,
+  "relative_path": "sound\\player\\attack\\player_punch_hit_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_punch_hit_02": {
+  "file": "player_punch_hit_02.wav",
+  "size": 10128,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44093,
+  "byte_rate": 23079,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10050,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 75,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4354,
+  "relative_path": "sound\\player\\attack\\player_punch_hit_02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_punch_hit_03": {
+  "file": "player_punch_hit_03.wav",
+  "size": 10262,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44059,
+  "byte_rate": 23062,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10184,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 76,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4416,
+  "relative_path": "sound\\player\\attack\\player_punch_hit_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "handgrenade_eq_end": {
+  "file": "handgrenade_eq_end.wav",
+  "size": 15220,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44167,
+  "byte_rate": 23118,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15142,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 113,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.655,
+  "relative_path": "sound\\player\\bodymove\\handgrenade_eq_end.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "handgrenade_eq_start": {
+  "file": "handgrenade_eq_start.wav",
+  "size": 15220,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44112,
+  "byte_rate": 23089,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 15142,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 113,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6558,
+  "relative_path": "sound\\player\\bodymove\\handgrenade_eq_start.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "itemget01_bullet01": {
+  "file": "itemget01_bullet01.wav",
+  "size": 6778,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43677,
+  "byte_rate": 22862,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6700,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 50,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2931,
+  "relative_path": "sound\\player\\item\\itemget01_bullet01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "item_get_03": {
+  "file": "item_get_03.wav",
+  "size": 8118,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43948,
+  "byte_rate": 23004,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 8040,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 60,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.3495,
+  "relative_path": "sound\\player\\item\\item_get_03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "bottle_handtouch_01": {
+  "file": "bottle_handtouch_01.wav",
+  "size": 9592,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44371,
+  "byte_rate": 23225,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 9514,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 71,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4096,
+  "relative_path": "sound\\player\\weapon\\bottle\\bottle_handtouch_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "bottle_throw_01": {
+  "file": "bottle_throw_01.wav",
+  "size": 6778,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44214,
+  "byte_rate": 23143,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6700,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 50,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2895,
+  "relative_path": "sound\\player\\weapon\\bottle\\bottle_throw_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "noarmo01_01": {
+  "file": "noarmo01_01.wav",
+  "size": 6242,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44156,
+  "byte_rate": 23112,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6164,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 46,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2667,
+  "relative_path": "sound\\player\\weapon\\common\\noarmo01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "axe_get": {
+  "file": "axe_get.wav",
+  "size": 22590,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43998,
+  "byte_rate": 23030,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 22512,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 168,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.9775,
+  "relative_path": "sound\\player\\weapon\\enemy_axe\\axe_get.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "handgrenade_throw_water01": {
+  "file": "handgrenade_throw_water01.wav",
+  "size": 51802,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44071,
+  "byte_rate": 23068,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 51724,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 386,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.2422,
+  "relative_path": "sound\\player\\weapon\\handgrenade\\handgrenade_throw_water01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "player_shotgun01_01": {
+  "file": "player_shotgun01_01.wav",
+  "size": 120678,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44101,
+  "byte_rate": 46168,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 120600,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 450,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.6122,
+  "relative_path": "sound\\player\\weapon\\shotgun\\player_shotgun01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "kidhandgun_shot01_01": {
+  "file": "kidhandgun_shot01_01.wav",
+  "size": 64934,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44098,
+  "byte_rate": 46165,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 64856,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 242,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 1.4049,
+  "relative_path": "sound\\player_kid\\weapon\\handgun\\kidhandgun_shot01_01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ui_menu_whoosh01": {
+  "file": "ui_menu_whoosh01.wav",
+  "size": 229486,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44121,
+  "byte_rate": 46189,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 229408,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 856,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 4.9667,
+  "relative_path": "sound\\ui\\common\\ui_menu_whoosh01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ui_menu_whoosh02": {
+  "file": "ui_menu_whoosh02.wav",
+  "size": 204830,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44117,
+  "byte_rate": 46184,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 204752,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 764,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 4.4333,
+  "relative_path": "sound\\ui\\common\\ui_menu_whoosh02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ui_menu_whoosh03": {
+  "file": "ui_menu_whoosh03.wav",
+  "size": 104062,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44100,
+  "byte_rate": 46167,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 103984,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 388,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.2523,
+  "relative_path": "sound\\ui\\common\\ui_menu_whoosh03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ui_menu_whoosh04": {
+  "file": "ui_menu_whoosh04.wav",
+  "size": 149354,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44101,
+  "byte_rate": 46168,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 149276,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 557,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 3.2333,
+  "relative_path": "sound\\ui\\common\\ui_menu_whoosh04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ui_menu_whoosh05": {
+  "file": "ui_menu_whoosh05.wav",
+  "size": 104062,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44112,
+  "byte_rate": 46179,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 103984,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 388,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.2517,
+  "relative_path": "sound\\ui\\common\\ui_menu_whoosh05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "ui_menu_whoosh06": {
+  "file": "ui_menu_whoosh06.wav",
+  "size": 120142,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 2,
+  "sample_rate": 44111,
+  "byte_rate": 46178,
+  "block_align": 268,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 120064,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 448,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 2.6,
+  "relative_path": "sound\\ui\\common\\ui_menu_whoosh06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wp_common_bottle_hit01": {
+  "file": "wp_common_bottle_hit01.wav",
+  "size": 6644,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44551,
+  "byte_rate": 23319,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 6566,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 49,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.2816,
+  "relative_path": "sound\\wp\\common\\wp_common_bottle_hit01.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wp_common_bottle_hit02": {
+  "file": "wp_common_bottle_hit02.wav",
+  "size": 10530,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44318,
+  "byte_rate": 23197,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 10452,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 78,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4506,
+  "relative_path": "sound\\wp\\common\\wp_common_bottle_hit02.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wp_common_bottle_hit03": {
+  "file": "wp_common_bottle_hit03.wav",
+  "size": 9860,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44121,
+  "byte_rate": 23094,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 9782,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 73,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.4236,
+  "relative_path": "sound\\wp\\common\\wp_common_bottle_hit03.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wp_common_bottle_hit04": {
+  "file": "wp_common_bottle_hit04.wav",
+  "size": 16158,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44109,
+  "byte_rate": 23088,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 16080,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 120,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6965,
+  "relative_path": "sound\\wp\\common\\wp_common_bottle_hit04.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wp_common_bottle_hit05": {
+  "file": "wp_common_bottle_hit05.wav",
+  "size": 12138,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 44104,
+  "byte_rate": 23085,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 12060,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 90,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.5224,
+  "relative_path": "sound\\wp\\common\\wp_common_bottle_hit05.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ },
+ "wp_common_bottle_hit06": {
+  "file": "wp_common_bottle_hit06.wav",
+  "size": 14550,
+  "error": null,
+  "format_tag": 2,
+  "format_name": "MS_ADPCM",
+  "channels": 1,
+  "sample_rate": 43968,
+  "byte_rate": 23014,
+  "block_align": 134,
+  "bits_per_sample": 4,
+  "cb_size": 32,
+  "samples_per_block": 256,
+  "num_coefs": 7,
+  "coefs": [
+   [
+    256,
+    0
+   ],
+   [
+    512,
+    -256
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    64
+   ],
+   [
+    240,
+    0
+   ],
+   [
+    460,
+    -208
+   ],
+   [
+    392,
+    -232
+   ]
+  ],
+  "coefs_standard": true,
+  "data_size": 14472,
+  "chunks": [
+   "fmt",
+   "data"
+  ],
+  "extra_chunks": [],
+  "num_blocks": 108,
+  "remainder_bytes": 0,
+  "aligned": true,
+  "duration_seconds": 0.6288,
+  "relative_path": "sound\\wp\\common\\wp_common_bottle_hit06.wav",
+  "streamed_file": "modelviewer_dlc2.streamed",
+  "tangoresource_file": "modelviewer_dlc2.tangoresource"
+ }
+}
